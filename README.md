@@ -2,7 +2,7 @@
 
 A Python command-line tool that looks up an IP address without an API token and displays network and location details, including **IP**, **Hostname**, **City**, **Region**, **Country**, **Loc** (longitude and latitude), **Org**, **Postal**, and **Timezone**.
 
-> **Alert:** This tool can—and is advised to—be paired with the **IP Logger** created earlier. Once the IP logger captures an incoming IP address, pass that IP into this geolocator to enrich the log entry with hostname, location, and network details. Only collect and look up IP addresses with proper authorization and in compliance with privacy and data-protection laws.
+> **Alert:** This tool can and is advised to be paired with the **IP Logger** created earlier. Once the IP logger captures an incoming IP address, pass that IP into this geolocator to enrich the log entry with hostname, location, and network details. Only collect and look up IP addresses with proper authorization and in compliance with privacy and data-protection laws.
 
 ## Features
 
