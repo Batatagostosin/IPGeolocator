@@ -33,7 +33,9 @@ A Python command-line tool that looks up an IP address without an API token and 
 ## Setup & Usage
 
 1. **Install external dependencies:**
-pip install requests pystyle
+
+`pip install requests pystyle`
 
 2. **Run the geolocator:**
-python [geolocator_script.py]
+
+`python [geolocator_script.py]`
