@@ -15,13 +15,21 @@ A Python command-line tool that looks up an IP address without an API token and 
 | Field | Description | Example |
 
 | `ip` | Target IPv4 or IPv6 address | `8.8.8.8` |
+
 | `hostname` | Reverse DNS hostname (if available) | `dns.google` |
+
 | `city` | City name | `Mountain View` |
+
 | `region` | State, district, or region | `California` |
+
 | `country` | Country code or name | `US` |
+
 | `loc` | Latitude and longitude coordinates | `37.3860,-122.0838` |
+
 | `org` | Autonomous System Number (ASN) / organization | `AS15169 Google LLC` |
+
 | `postal` | Postal or ZIP code | `94043` |
+
 | `timezone` | Timezone identifier | `America/Los_Angeles` |
 
 ## Requirements
